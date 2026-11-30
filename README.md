@@ -4,6 +4,7 @@
 
 **用中英对照的方式，读透 AI 领域最值得读的 100 篇论文。**
 
+**进度：33 / 100** · 每篇一个 PDF · 写完检查完单独推送
 
 </div>
 
@@ -15,6 +16,7 @@
 └── *.pdf          # 每篇一个 PDF，文件名即论文名
 
 ```
+
 ---
 
 ## 为什么要有这个仓库
@@ -54,44 +56,120 @@
 
 状态：✅ 已推送 ｜ 🚧 撰写中 ｜ ⏳ 计划中
 
+### 已完成（001–033）
+
 | # | 论文 | 年份 | 领域 | 为什么必读 | 状态 |
 |---:|---|---:|---|---|---|
 | 001 | [Attention Is All You Need](Attention%20Is%20All%20You%20Need.pdf) | 2017 | NLP / 架构 | 去掉循环与卷积，只用注意力建模序列；今天所有大模型的骨架 | ✅ |
-| 002 | [ImageNet Classification with Deep Convolutional Neural Networks](ImageNet%20Classification%20with%20Deep%20Convolutional%20Neural%20Networks.pdf) | 2012 | 视觉 | 深度学习复兴的起点：GPU + ReLU + Dropout + 数据增强，ImageNet 错误率骤降 | ✅ |
-| 003 | [Generative Adversarial Nets](Generative%20Adversarial%20Nets.pdf) | 2014 | 生成模型 | 用"生成器和判别器互相博弈"绕开显式概率建模，开创对抗生成 | ✅ |
-| 004 | [Deep Residual Learning for Image Recognition](Deep%20Residual%20Learning%20for%20Image%20Recognition.pdf) | 2015 | 视觉 / 架构 | 残差连接让上百层网络可训练，几乎是所有现代深层网络的标准件 | ✅ |
-| 005 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](BERT%EF%BC%9APre-training%20of%20Deep%20Bidirectional%20Transformers%20for%20Language%20Understanding.pdf) | 2018 | NLP | 把 Transformer 编码器用于双向预训练，"预训练 + 微调"范式的代表 | ✅ |
+| 002 | [ImageNet Classification with Deep Convolutional Neural Networks](ImageNet%20Classification%20with%20Deep%20Convolutional%20Neural%20Networks.pdf) | 2012 | 视觉 | 深度学习复兴的起点：GPU + ReLU + Dropout + 数据增强 | ✅ |
+| 003 | [Generative Adversarial Nets](Generative%20Adversarial%20Nets.pdf) | 2014 | 生成模型 | 生成器与判别器互相博弈，绕开显式概率建模 | ✅ |
+| 004 | [Deep Residual Learning for Image Recognition](Deep%20Residual%20Learning%20for%20Image%20Recognition.pdf) | 2015 | 视觉 / 架构 | 残差连接让上百层网络可训练，现代深层网络标准件 | ✅ |
+| 005 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](BERT%EF%BC%9APre-training%20of%20Deep%20Bidirectional%20Transformers%20for%20Language%20Understanding.pdf) | 2018 | NLP | Transformer 编码器双向预训练，"预训练 + 微调"范式的代表 | ✅ |
+| 006 | [Long Short-Term Memory](Long%20Short-Term%20Memory.pdf) | 1997 | 序列建模 | 门控解决长依赖，预训练时代之前序列建模的默认值 | ✅ |
+| 007 | [Sequence to Sequence Learning with Neural Networks](Sequence%20to%20Sequence%20Learning%20with%20Neural%20Networks.pdf) | 2014 | 序列转换 |  encoder-decoder 的开山之作，机器翻译的神经化起点 | ✅ |
+| 008 | [Neural Machine Translation by Jointly Learning to Align and Translate](Neural%20Machine%20Translation%20by%20Jointly%20Learning%20to%20Align%20and%20Translate.pdf) | 2014 | 注意力 | 注意力机制首次系统化落地，直接通向 Transformer | ✅ |
+| 009 | [Very Deep Convolutional Networks for Large-Scale Image Recognition](Very%20Deep%20Convolutional%20Networks%20for%20Large-Scale%20Image%20Recognition.pdf) | 2014 | 视觉 | VGG：用连续 3×3 卷积换深度，证明"深而窄"的有效性 | ✅ |
+| 010 | [Going Deeper with Convolutions](Going%20Deeper%20with%20Convolutions.pdf) | 2014 | 视觉 | GoogLeNet / Inception：多尺度并行 + 1×1 降维 | ✅ |
+| 011 | [Efficient Estimation of Word Representations in Vector Space](Efficient%20Estimation%20of%20Word%20Representations%20in%20Vector%20Space.pdf) | 2013 | NLP | Word2Vec：把词变成可运算的向量，NLP 深度学习的入口 | ✅ |
+| 012 | [Auto-Encoding Variational Bayes](Auto-Encoding%20Variational%20Bayes.pdf) | 2013 | 生成模型 | VAE：变分推断 + 重参数化，生成模型两条主干之一 | ✅ |
+| 013 | [Batch Normalization](Batch%20Normalization.pdf) | 2015 | 训练技巧 | 让深层网络训练稳定可控，几乎成为卷积网络标配 | ✅ |
+| 014 | [Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation](Rich%20Feature%20Hierarchies%20for%20Accurate%20Object%20Detection%20and%20Semantic%20Segmentation.pdf) | 2013 | 检测 | R-CNN：深度学习攻入目标检测，two-stage 路线开端 | ✅ |
+| 015 | [U-Net: Convolutional Networks for Biomedical Image Segmentation](U-Net%EF%BC%9AConvolutional%20Networks%20for%20Biomedical%20Image%20Segmentation.pdf) | 2015 | 分割 | 编码器-解码器 + 跳跃连接，小数据也能做像素级分割 | ✅ |
+| 016 | [Fully Convolutional Networks for Semantic Segmentation](Fully%20Convolutional%20Networks%20for%20Semantic%20Segmentation.pdf) | 2015 | 分割 | 把全连接换成卷积，端到端语义分割的起点 | ✅ |
+| 017 | [Fast R-CNN](Fast%20R-CNN.pdf) | 2015 | 检测 | 共享卷积计算 + RoI Pooling，检测从"逐候选框算"变成"一次算" | ✅ |
+| 018 | [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](Faster%20R-CNN%EF%BC%9ATowards%20Real-Time%20Object%20Detection%20with%20Region%20Proposal%20Networks.pdf) | 2015 | 检测 | RPN 让候选框也由网络生成，two-stage 检测成熟形态 | ✅ |
+| 019 | [Playing Atari with Deep Reinforcement Learning](Playing%20Atari%20with%20Deep%20Reinforcement%20Learning.pdf) | 2013 | 强化学习 | DQN：经验回放 + 目标网络，深度强化学习爆发起点 | ✅ |
+| 020 | [You Only Look Once: Unified, Real-Time Object Detection](You%20Only%20Look%20Once%EF%BC%9AUnified%2C%20Real-Time%20Object%20Detection.pdf) | 2015 | 检测 | YOLO：把检测变成一次回归，one-stage 实时检测开端 | ✅ |
+| 021 | [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](Dropout%EF%BC%9AA%20Simple%20Way%20to%20Prevent%20Neural%20Networks%20from%20Overfitting.pdf) | 2014 | 正则化 | 随机失活等价于廉价集成，深度学习最重要正则化之一 | ✅ |
+| 022 | [Adam: A Method for Stochastic Optimization](Adam%EF%BC%9AA%20Method%20for%20Stochastic%20Optimization.pdf) | 2014 | 优化 | 动量 + 自适应学习率，至今最常用的默认优化器 | ✅ |
+| 023 | [Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks](Unsupervised%20Representation%20Learning%20with%20Deep%20Convolutional%20Generative%20Adversarial%20Networks.pdf) | 2015 | 生成模型 | DCGAN：把 GAN 稳定训练的结构经验固定下来 | ✅ |
+| 024 | [Mastering the game of Go with deep neural networks and tree search](Mastering%20the%20game%20of%20Go%20with%20deep%20neural%20networks%20and%20tree%20search.pdf) | 2016 | 强化学习 | AlphaGo：搜索 + 深度网络首次战胜人类顶尖棋手 | ✅ |
+| 025 | [Improving Language Understanding by Generative Pre-Training](Improving%20Language%20Understanding%20by%20Generative%20Pre-Training.pdf) | 2018 | NLP | GPT-1：自回归生成式预训练 + 判别式微调 | ✅ |
+| 026 | [Layer Normalization](Layer%20Normalization.pdf) | 2016 | 训练技巧 | 不依赖 batch 的归一化，Transformer / 大模型标配 | ✅ |
+| 027 | [Language Models are Few-Shot Learners](Language%20Models%20are%20Few-Shot%20Learners.pdf) | 2020 | NLP | GPT-3：规模带来上下文学习，prompt 成为新界面 | ✅ |
+| 028 | [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](An%20Image%20is%20Worth%2016x16%20Words%EF%BC%9ATransformers%20for%20Image%20Recognition%20at%20Scale.pdf) | 2020 | 视觉 | ViT：把图像切成 patch 序列，Transformer 跨进视觉 | ✅ |
+| 029 | [Learning Transferable Visual Models From Natural Language Supervision](Learning%20Transferable%20Visual%20Models%20From%20Natural%20Language%20Supervision.pdf) | 2021 | 多模态 | CLIP：图文对比学习，零样本分类与多模态时代入口 | ✅ |
+| 030 | [Denoising Diffusion Probabilistic Models](Denoising%20Diffusion%20Probabilistic%20Models.pdf) | 2020 | 生成模型 | DDPM：扩散模型实用化，图像生成新主线 | ✅ |
+| 031 | [Language Models are Unsupervised Multitask Learners](Language%20Models%20are%20Unsupervised%20Multitask%20Learners.pdf) | 2019 | NLP | GPT-2：WebText + 零样本任务迁移，规模律初现 | ✅ |
+| 032 | [Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](Transformer-XL%EF%BC%9AAttentive%20Language%20Models%20Beyond%20a%20Fixed-Length%20Context.pdf) | 2019 | NLP / 架构 | 段级循环 + 相对位置编码，第一次认真处理长上下文 | ✅ |
+| 033 | [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](Exploring%20the%20Limits%20of%20Transfer%20Learning%20with%20a%20Unified%20Text-to-Text%20Transformer.pdf) | 2019 | NLP | T5：text-to-text 统一框架 + C4 + 系统消融，预训练配方集大成 | ✅ |
+
+### 规划中（034–100）
+
+> 按里程碑价值编排，后续可能微调顺序。
 
 <details>
-<summary>点击展开后续规划论文（前 30 篇）</summary>
+<summary>点击展开后 67 篇规划</summary>
 
 | # | 论文 | 年份 | 方向 |
 |---:|---|---:|---|
-| 006 | Long Short-Term Memory | 1997 | 序列建模 |
-| 007 | Sequence to Sequence Learning with Neural Networks | 2014 | 序列转换 |
-| 008 | Neural Machine Translation by Jointly Learning to Align and Translate | 2014 | 注意力 |
-| 009 | Very Deep Convolutional Networks for Large-Scale Image Recognition (VGG) | 2014 | 视觉 |
-| 010 | Going Deeper with Convolutions (GoogLeNet / Inception) | 2014 | 视觉 |
-| 011 | Batch Normalization: Accelerating Deep Network Training | 2015 | 训练技巧 |
-| 012 | Faster R-CNN | 2015 | 检测 |
-| 013 | You Only Look Once (YOLO) | 2015 | 检测 |
-| 014 | Neural Style Transfer / Perceptual Losses | 2015 | 生成 |
-| 015 | Auto-Encoding Variational Bayes (VAE) | 2013 | 生成模型 |
-| 016 | Playing Atari with Deep Reinforcement Learning (DQN) | 2013 | 强化学习 |
-| 017 | Human-level control through deep reinforcement learning | 2015 | 强化学习 |
-| 018 | Mastering the game of Go with deep neural networks and tree search | 2016 | 强化学习 |
-| 019 | Dropout: A Simple Way to Prevent Neural Networks from Overfitting | 2014 | 正则化 |
-| 020 | Adam: A Method for Stochastic Optimization | 2014 | 优化 |
-| 021 | Layer Normalization | 2016 | 训练技巧 |
-| 022 | Xception / Depthwise Separable Convolutions | 2016 | 视觉 |
-| 023 | Neural Architecture Search with Reinforcement Learning | 2016 | AutoML |
-| 024 | Weight Agnostic Neural Networks / lottery ticket 系列 | 2018+ | 理论 |
-| 025 | GPT: Improving Language Understanding by Generative Pre-Training | 2018 | NLP |
-| 026 | ELMo: Deep contextualized word representations | 2018 | NLP |
-| 027 | GPT-2 / Language Models are Unsupervised Multitask Learners | 2019 | NLP |
-| 028 | Denoising Diffusion Probabilistic Models (DDPM) | 2020 | 生成模型 |
-| 029 | An Image is Worth 16x16 Words (ViT) | 2020 | 视觉 / Transformer |
-| 030 | Learning Transferable Visual Models From Natural Language Supervision (CLIP) | 2021 | 多模态 |
+| 034 | BART: Denoising Sequence-to-Sequence Pre-training | 2019 | NLP / 生成 |
+| 035 | RoBERTa: A Robustly Optimized BERT Pretraining Approach | 2019 | NLP |
+| 036 | XLNet: Generalized Autoregressive Pretraining | 2019 | NLP |
+| 037 | ELECTRA: Pre-training Text Encoders as Discriminators | 2020 | NLP |
+| 038 | LLaMA: Open and Efficient Foundation Language Models | 2023 | 大模型 |
+| 039 | LoRA: Low-Rank Adaptation of Large Language Models | 2021 | 高效微调 |
+| 040 | Chain-of-Thought Prompting Elicits Reasoning in LLMs | 2022 | 推理 |
+| 041 | Training Language Models to Follow Instructions (InstructGPT) | 2022 | 对齐 |
+| 042 | Scaling Laws for Neural Language Models | 2020 | 规模律 |
+| 043 | Training Compute-Optimal Large Language Models (Chinchilla) | 2022 | 规模律 |
+| 044 | FlashAttention: Fast and Memory-Efficient Exact Attention | 2022 | 系统 / 架构 |
+| 045 | Outrageously Large Neural Networks (MoE) | 2017 | 架构 |
+| 046 | Switch Transformers | 2021 | 架构 |
+| 047 | Retrieval-Augmented Generation for Knowledge-Intensive NLP | 2020 | 检索增强 |
+| 048 | Dense Passage Retrieval for Open-Domain Question Answering | 2020 | 检索增强 |
+| 049 | Direct Preference Optimization | 2023 | 对齐 |
+| 050 | Deep Reinforcement Learning from Human Preferences | 2017 | 对齐 / RL |
+| 051 | Masked Autoencoders Are Scalable Vision Learners (MAE) | 2021 | 视觉自监督 |
+| 052 | Swin Transformer: Hierarchical Vision Transformer | 2021 | 视觉 |
+| 053 | End-to-End Object Detection with Transformers (DETR) | 2020 | 检测 |
+| 054 | Mask R-CNN | 2017 | 检测 / 分割 |
+| 055 | Feature Pyramid Networks for Object Detection | 2017 | 检测 |
+| 056 | Focal Loss for Dense Object Detection | 2017 | 检测 |
+| 057 | Momentum Contrast for Unsupervised Visual Representation Learning | 2020 | 视觉自监督 |
+| 058 | A Simple Framework for Contrastive Learning (SimCLR) | 2020 | 视觉自监督 |
+| 059 | Bootstrap Your Own Latent (BYOL) | 2020 | 视觉自监督 |
+| 060 | Emerging Properties in Self-Supervised Vision Transformers (DINO) | 2021 | 视觉自监督 |
+| 061 | Zero-Shot Text-to-Image Generation (DALL·E) | 2021 | 生成 |
+| 062 | High-Resolution Image Synthesis with Latent Diffusion Models | 2022 | 生成 |
+| 063 | A Style-Based Generator Architecture for GANs (StyleGAN) | 2019 | 生成 |
+| 064 | Wasserstein GAN | 2017 | 生成 |
+| 065 | Image-to-Image Translation with Conditional Adversarial Nets | 2017 | 生成 |
+| 066 | Unpaired Image-to-Image Translation (CycleGAN) | 2017 | 生成 |
+| 067 | Perceptual Losses for Real-Time Style Transfer | 2016 | 生成 |
+| 068 | World Models | 2018 | 强化学习 |
+| 069 | Mastering Chess and Shogi by Self-Play (AlphaZero) | 2017 | 强化学习 |
+| 070 | Mastering Atari, Go, Chess and Shogi (MuZero) | 2019 | 强化学习 |
+| 071 | Proximal Policy Optimization Algorithms | 2017 | 强化学习 |
+| 072 | Asynchronous Advantage Actor-Critic (A3C) | 2016 | 强化学习 |
+| 073 | Soft Actor-Critic | 2018 | 强化学习 |
+| 074 | Decision Transformer | 2021 | 强化学习 |
+| 075 | Mamba: Linear-Time Sequence Modeling with Selective SSMs | 2023 | 架构 |
+| 076 | Efficiently Modeling Long Sequences with Structured State Spaces | 2022 | 架构 |
+| 077 | Hyena Hierarchy: Towards Larger Convolutional Language Models | 2023 | 架构 |
+| 078 | Longformer: The Long-Document Transformer | 2020 | 长上下文 |
+| 079 | Big Bird: Transformers for Longer Sequences | 2020 | 长上下文 |
+| 080 | Reformer: The Efficient Transformer | 2020 | 长上下文 |
+| 081 | Megatron-LM: Training Multi-Billion Parameter Language Models | 2019 | 大模型系统 |
+| 082 | PaLM: Scaling Language Modeling with Pathways | 2022 | 大模型 |
+| 083 | Prefix-Tuning: Optimizing Continuous Prompts for Generation | 2021 | 高效微调 |
+| 084 | The Power of Scale for Parameter-Efficient Prompt Tuning | 2021 | 高效微调 |
+| 085 | Parameter-Efficient Transfer Learning for NLP (Adapter) | 2019 | 高效微调 |
+| 086 | LLM.int8(): 8-bit Matrix Multiplication for Transformers | 2022 | 量化 |
+| 087 | GPTQ: Accurate Post-Training Quantization | 2022 | 量化 |
+| 088 | Self-Instruct: Aligning Language Models with Self-Generated Instructions | 2022 | 对齐 / 数据 |
+| 089 | Toolformer: Language Models Can Teach Themselves to Use Tools | 2023 | 工具调用 |
+| 090 | ReAct: Synergizing Reasoning and Acting in Language Models | 2022 | Agent |
+| 091 | Self-Consistency Improves Chain of Thought Reasoning | 2022 | 推理 |
+| 092 | Tree of Thoughts: Deliberate Problem Solving with LLMs | 2023 | 推理 |
+| 093 | Reflexion: Language Agents with Verbal Reinforcement Learning | 2023 | Agent |
+| 094 | Training Verifiers to Solve Math Word Problems | 2021 | 推理 |
+| 095 | Let's Verify Step by Step | 2023 | 推理 |
+| 096 | Visual Instruction Tuning (LLaVA) | 2023 | 多模态 |
+| 097 | DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via RL | 2025 | 推理 / RL |
+| 098 | Segment Anything | 2023 | 视觉 / 分割 |
+| 099 | Robust Speech Recognition via Large-Scale Weak Supervision (Whisper) | 2022 | 语音 |
+| 100 | GPT-4 Technical Report | 2023 | 大模型 |
 
 </details>
 
@@ -102,9 +180,8 @@
 - **串起来读**：按清单顺序读，你会发现很多论文是在直接回应前一篇的缺陷（ResNet 回应深层退化、Transformer 回应 RNN 顺序瓶颈、BERT 把 Transformer 编码器推向预训练）；
 - **不要逐字死磕**：工程细节（数据集、超参数表）第一遍可以略过，重点看"为什么这样设计"。
 
-
-
 ## 关于翻译
+
 - 论文原文、图表归原作者及其机构所有；本仓库的中文导读仅供学习研究使用，不构成对原文的替代；
 - 如需引用论文，请引用 original paper；如需引用本导读，请注明本仓库地址。
 
@@ -116,4 +193,4 @@
 
 ---
 
-<p align="center">持续更新中</p>
+<p align="center">持续更新中 · 33 / 100</p>
