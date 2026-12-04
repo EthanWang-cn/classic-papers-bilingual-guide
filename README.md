@@ -4,7 +4,7 @@
 
 **用中英对照的方式，读透 AI 领域最值得读的 100 篇论文。**
 
-**进度：33 / 100** · 每篇一个 PDF · 写完检查完单独推送
+**进度：50 / 100** · 每篇一个 PDF · 写完检查完单独推送
 
 </div>
 
@@ -56,7 +56,7 @@
 
 状态：✅ 已推送 ｜ 🚧 撰写中 ｜ ⏳ 计划中
 
-### 已完成（001–033）
+### 已完成（001–050）
 
 | # | 论文 | 年份 | 领域 | 为什么必读 | 状态 |
 |---:|---|---:|---|---|---|
@@ -93,75 +93,75 @@
 | 031 | [Language Models are Unsupervised Multitask Learners](Language%20Models%20are%20Unsupervised%20Multitask%20Learners.pdf) | 2019 | NLP | GPT-2：WebText + 零样本任务迁移，规模律初现 | ✅ |
 | 032 | [Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](Transformer-XL%EF%BC%9AAttentive%20Language%20Models%20Beyond%20a%20Fixed-Length%20Context.pdf) | 2019 | NLP / 架构 | 段级循环 + 相对位置编码，第一次认真处理长上下文 | ✅ |
 | 033 | [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](Exploring%20the%20Limits%20of%20Transfer%20Learning%20with%20a%20Unified%20Text-to-Text%20Transformer.pdf) | 2019 | NLP | T5：text-to-text 统一框架 + C4 + 系统消融，预训练配方集大成 | ✅ |
+| 034 | [BART：Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension](BART%EF%BC%9ADenoising%20Sequence-to-Sequence%20Pre-training%20for%20Natural%20Language%20Generation%2C%20Translation%2C%20and%20Comprehension.pdf) | 2019 | NLP / 生成 | 去噪自编码预训练，把 BERT 的理解力与 GPT 的生成力合到一个框架 | ✅ |
+| 035 | [RoBERTa：A Robustly Optimized BERT Pretraining Approach](RoBERTa%EF%BC%9AA%20Robustly%20Optimized%20BERT%20Pretraining%20Approach.pdf) | 2019 | NLP | 更大批量、更多数据、去掉 NSP——证明 BERT 的配方还能再榨一大截 | ✅ |
+| 036 | [XLNet：Generalized Autoregressive Pretraining for Language Understanding](XLNet%EF%BC%9AGeneralized%20Autoregressive%20Pretraining%20for%20Language%20Understanding.pdf) | 2019 | NLP | 排列语言建模，把自回归与双向上下文统一，补足 BERT 的掩码偏差 | ✅ |
+| 037 | [ELECTRA：Pre-training Text Encoders as Discriminators Rather Than Generators](ELECTRA%EF%BC%9APre-training%20Text%20Encoders%20as%20Discriminators%20Rather%20Than%20Generators.pdf) | 2020 | NLP | 判别式预训练：让模型当「找茬评委」，算力效率远超掩码语言模型 | ✅ |
+| 038 | [LLaMA：Open and Efficient Foundation Language Models](LLaMA%EF%BC%9AOpen%20and%20Efficient%20Foundation%20Language%20Models.pdf) | 2023 | 大模型 | 开源基座模型起点：用更多 token 训更小模型，把大模型带回研究社区 | ✅ |
+| 039 | [LoRA：Low-Rank Adaptation of Large Language Models](LoRA%EF%BC%9ALow-Rank%20Adaptation%20of%20Large%20Language%20Models.pdf) | 2021 | 高效微调 | 冻结原权重、只训低秩增量，微调成本下降几个数量级 | ✅ |
+| 040 | [Chain-of-Thought Prompting：Elicits Reasoning in Large Language Models](Chain-of-Thought%20Prompting%EF%BC%9AElicits%20Reasoning%20in%20Large%20Language%20Models.pdf) | 2022 | 推理 | 在提示里写「让我们一步步思考」，大模型推理能力被瞬间解锁 | ✅ |
+| 041 | [Self-Consistency：Improves Chain of Thought Reasoning in Language Models](Self-Consistency%EF%BC%9AImproves%20Chain%20of%20Thought%20Reasoning%20in%20Language%20Models.pdf) | 2022 | 推理 | 采样多条推理路径再投票：一致性本身就是置信度 | ✅ |
+| 042 | [Tree of Thoughts：Deliberate Problem Solving with Large Language Models](Tree%20of%20Thoughts%EF%BC%9ADeliberate%20Problem%20Solving%20with%20Large%20Language%20Models.pdf) | 2023 | 推理 | 把线性思维链扩展成可搜索的树，引入 BFS/DFS、评估与回溯 | ✅ |
+| 043 | [ReAct：Synergizing Reasoning and Acting in Language Models](ReAct%EF%BC%9ASynergizing%20Reasoning%20and%20Acting%20in%20Language%20Models.pdf) | 2022 | Agent | 推理与行动交替进行，现代 Agent 范式的开篇 | ✅ |
+| 044 | [FlashAttention：Fast and Memory-Efficient Exact Attention with IO-Awareness](FlashAttention%EF%BC%9AFast%20and%20Memory-Efficient%20Exact%20Attention%20with%20IO-Awareness.pdf) | 2022 | 系统 / 架构 | 把注意力看成显存搬运问题：分块、融合、重计算，精确注意力也能飞快 | ✅ |
+| 045 | [QLoRA：Efficient Finetuning of Quantized LLMs](QLoRA%EF%BC%9AEfficient%20Finetuning%20of%20Quantized%20LLMs.pdf) | 2023 | 高效微调 | 4-bit 量化基座 + LoRA，单张消费级显卡微调 65B 模型 | ✅ |
+| 046 | [Llama 2：Open Foundation and Fine-Tuned Chat Models](Llama%202%EF%BC%9AOpen%20Foundation%20and%20Fine-Tuned%20Chat%20Models.pdf) | 2023 | 大模型 | 开源可商用对话模型 + 完整 RLHF 配方，工业级对齐实践手册 | ✅ |
+| 047 | [Mamba：Linear-Time Sequence Modeling with Selective State Spaces](Mamba%EF%BC%9ALinear-Time%20Sequence%20Modeling%20with%20Selective%20State%20Spaces.pdf) | 2023 | 架构 | 让状态空间的参数随输入变化，线性时间建模序列，Transformer 之外的强力候选 | ✅ |
+| 048 | [Mixtral of Experts：稀疏专家混合大模型](Mixtral%20of%20Experts%EF%BC%9A%E7%A8%80%E7%96%8F%E4%B8%93%E5%AE%B6%E6%B7%B7%E5%90%88%E5%A4%A7%E6%A8%A1%E5%9E%8B.pdf) | 2024 | 架构 | 每层 8 个专家只激活 2 个：参数量很大、每次计算很小，开源 MoE 代表 | ✅ |
+| 049 | [Direct Preference Optimization：你的语言模型其实就是一个奖励模型](Direct%20Preference%20Optimization%EF%BC%9A%E4%BD%A0%E7%9A%84%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%85%B6%E5%AE%9E%E5%B0%B1%E6%98%AF%E4%B8%80%E4%B8%AA%E5%A5%96%E5%8A%B1%E6%A8%A1%E5%9E%8B.pdf) | 2023 | 对齐 | 把 RLHF 的奖励与策略合并，用分类损失直接做偏好优化 | ✅ |
+| 050 | [InstructGPT：用人类反馈训练语言模型遵循指令](InstructGPT%EF%BC%9A%E7%94%A8%E4%BA%BA%E7%B1%BB%E5%8F%8D%E9%A6%88%E8%AE%AD%E7%BB%83%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E9%81%B5%E5%BE%AA%E6%8C%87%E4%BB%A4.pdf) | 2022 | 对齐 | SFT + 奖励模型 + PPO 三阶段，ChatGPT 之前最重要的对齐 blueprint | ✅ |
 
-### 规划中（034–100）
+### 规划中（051–100）
 
-> 按里程碑价值编排，后续可能微调顺序。
+> 按里程碑价值编排，后续可能微调顺序。已完成的论文会从规划清单移入上方已完成清单。
 
 <details>
-<summary>点击展开后 67 篇规划</summary>
+<summary>点击展开后 50 篇规划</summary>
 
 | # | 论文 | 年份 | 方向 |
 |---:|---|---:|---|
-| 034 | BART: Denoising Sequence-to-Sequence Pre-training | 2019 | NLP / 生成 |
-| 035 | RoBERTa: A Robustly Optimized BERT Pretraining Approach | 2019 | NLP |
-| 036 | XLNet: Generalized Autoregressive Pretraining | 2019 | NLP |
-| 037 | ELECTRA: Pre-training Text Encoders as Discriminators | 2020 | NLP |
-| 038 | LLaMA: Open and Efficient Foundation Language Models | 2023 | 大模型 |
-| 039 | LoRA: Low-Rank Adaptation of Large Language Models | 2021 | 高效微调 |
-| 040 | Chain-of-Thought Prompting Elicits Reasoning in LLMs | 2022 | 推理 |
-| 041 | Training Language Models to Follow Instructions (InstructGPT) | 2022 | 对齐 |
-| 042 | Scaling Laws for Neural Language Models | 2020 | 规模律 |
-| 043 | Training Compute-Optimal Large Language Models (Chinchilla) | 2022 | 规模律 |
-| 044 | FlashAttention: Fast and Memory-Efficient Exact Attention | 2022 | 系统 / 架构 |
-| 045 | Outrageously Large Neural Networks (MoE) | 2017 | 架构 |
-| 046 | Switch Transformers | 2021 | 架构 |
-| 047 | Retrieval-Augmented Generation for Knowledge-Intensive NLP | 2020 | 检索增强 |
-| 048 | Dense Passage Retrieval for Open-Domain Question Answering | 2020 | 检索增强 |
-| 049 | Direct Preference Optimization | 2023 | 对齐 |
-| 050 | Deep Reinforcement Learning from Human Preferences | 2017 | 对齐 / RL |
-| 051 | Masked Autoencoders Are Scalable Vision Learners (MAE) | 2021 | 视觉自监督 |
-| 052 | Swin Transformer: Hierarchical Vision Transformer | 2021 | 视觉 |
-| 053 | End-to-End Object Detection with Transformers (DETR) | 2020 | 检测 |
-| 054 | Mask R-CNN | 2017 | 检测 / 分割 |
-| 055 | Feature Pyramid Networks for Object Detection | 2017 | 检测 |
-| 056 | Focal Loss for Dense Object Detection | 2017 | 检测 |
-| 057 | Momentum Contrast for Unsupervised Visual Representation Learning | 2020 | 视觉自监督 |
-| 058 | A Simple Framework for Contrastive Learning (SimCLR) | 2020 | 视觉自监督 |
-| 059 | Bootstrap Your Own Latent (BYOL) | 2020 | 视觉自监督 |
-| 060 | Emerging Properties in Self-Supervised Vision Transformers (DINO) | 2021 | 视觉自监督 |
-| 061 | Zero-Shot Text-to-Image Generation (DALL·E) | 2021 | 生成 |
-| 062 | High-Resolution Image Synthesis with Latent Diffusion Models | 2022 | 生成 |
-| 063 | A Style-Based Generator Architecture for GANs (StyleGAN) | 2019 | 生成 |
-| 064 | Wasserstein GAN | 2017 | 生成 |
-| 065 | Image-to-Image Translation with Conditional Adversarial Nets | 2017 | 生成 |
-| 066 | Unpaired Image-to-Image Translation (CycleGAN) | 2017 | 生成 |
-| 067 | Perceptual Losses for Real-Time Style Transfer | 2016 | 生成 |
-| 068 | World Models | 2018 | 强化学习 |
-| 069 | Mastering Chess and Shogi by Self-Play (AlphaZero) | 2017 | 强化学习 |
-| 070 | Mastering Atari, Go, Chess and Shogi (MuZero) | 2019 | 强化学习 |
-| 071 | Proximal Policy Optimization Algorithms | 2017 | 强化学习 |
-| 072 | Asynchronous Advantage Actor-Critic (A3C) | 2016 | 强化学习 |
-| 073 | Soft Actor-Critic | 2018 | 强化学习 |
-| 074 | Decision Transformer | 2021 | 强化学习 |
-| 075 | Mamba: Linear-Time Sequence Modeling with Selective SSMs | 2023 | 架构 |
-| 076 | Efficiently Modeling Long Sequences with Structured State Spaces | 2022 | 架构 |
-| 077 | Hyena Hierarchy: Towards Larger Convolutional Language Models | 2023 | 架构 |
-| 078 | Longformer: The Long-Document Transformer | 2020 | 长上下文 |
-| 079 | Big Bird: Transformers for Longer Sequences | 2020 | 长上下文 |
-| 080 | Reformer: The Efficient Transformer | 2020 | 长上下文 |
-| 081 | Megatron-LM: Training Multi-Billion Parameter Language Models | 2019 | 大模型系统 |
-| 082 | PaLM: Scaling Language Modeling with Pathways | 2022 | 大模型 |
-| 083 | Prefix-Tuning: Optimizing Continuous Prompts for Generation | 2021 | 高效微调 |
-| 084 | The Power of Scale for Parameter-Efficient Prompt Tuning | 2021 | 高效微调 |
-| 085 | Parameter-Efficient Transfer Learning for NLP (Adapter) | 2019 | 高效微调 |
-| 086 | LLM.int8(): 8-bit Matrix Multiplication for Transformers | 2022 | 量化 |
-| 087 | GPTQ: Accurate Post-Training Quantization | 2022 | 量化 |
-| 088 | Self-Instruct: Aligning Language Models with Self-Generated Instructions | 2022 | 对齐 / 数据 |
-| 089 | Toolformer: Language Models Can Teach Themselves to Use Tools | 2023 | 工具调用 |
-| 090 | ReAct: Synergizing Reasoning and Acting in Language Models | 2022 | Agent |
-| 091 | Self-Consistency Improves Chain of Thought Reasoning | 2022 | 推理 |
-| 092 | Tree of Thoughts: Deliberate Problem Solving with LLMs | 2023 | 推理 |
+| 051 | Scaling Laws for Neural Language Models | 2020 | 规模律 |
+| 052 | Training Compute-Optimal Large Language Models (Chinchilla) | 2022 | 规模律 |
+| 053 | Outrageously Large Neural Networks (MoE) | 2017 | 架构 |
+| 054 | Switch Transformers | 2021 | 架构 |
+| 055 | Retrieval-Augmented Generation for Knowledge-Intensive NLP | 2020 | 检索增强 |
+| 056 | Dense Passage Retrieval for Open-Domain Question Answering | 2020 | 检索增强 |
+| 057 | Deep Reinforcement Learning from Human Preferences | 2017 | 对齐 / RL |
+| 058 | Masked Autoencoders Are Scalable Vision Learners (MAE) | 2021 | 视觉自监督 |
+| 059 | Swin Transformer: Hierarchical Vision Transformer | 2021 | 视觉 |
+| 060 | End-to-End Object Detection with Transformers (DETR) | 2020 | 检测 |
+| 061 | Mask R-CNN | 2017 | 检测 / 分割 |
+| 062 | Feature Pyramid Networks for Object Detection | 2017 | 检测 |
+| 063 | Focal Loss for Dense Object Detection | 2017 | 检测 |
+| 064 | Momentum Contrast for Unsupervised Visual Representation Learning | 2020 | 视觉自监督 |
+| 065 | A Simple Framework for Contrastive Learning (SimCLR) | 2020 | 视觉自监督 |
+| 066 | Bootstrap Your Own Latent (BYOL) | 2020 | 视觉自监督 |
+| 067 | Emerging Properties in Self-Supervised Vision Transformers (DINO) | 2021 | 视觉自监督 |
+| 068 | Zero-Shot Text-to-Image Generation (DALL·E) | 2021 | 生成 |
+| 069 | High-Resolution Image Synthesis with Latent Diffusion Models | 2022 | 生成 |
+| 070 | A Style-Based Generator Architecture for GANs (StyleGAN) | 2019 | 生成 |
+| 071 | Wasserstein GAN | 2017 | 生成 |
+| 072 | Image-to-Image Translation with Conditional Adversarial Nets | 2017 | 生成 |
+| 073 | Unpaired Image-to-Image Translation (CycleGAN) | 2017 | 生成 |
+| 074 | Mastering Chess and Shogi by Self-Play (AlphaZero) | 2017 | 强化学习 |
+| 075 | Mastering Atari, Go, Chess and Shogi (MuZero) | 2019 | 强化学习 |
+| 076 | Proximal Policy Optimization Algorithms | 2017 | 强化学习 |
+| 077 | Soft Actor-Critic | 2018 | 强化学习 |
+| 078 | Decision Transformer | 2021 | 强化学习 |
+| 079 | Efficiently Modeling Long Sequences with Structured State Spaces | 2022 | 架构 |
+| 080 | Hyena Hierarchy: Towards Larger Convolutional Language Models | 2023 | 架构 |
+| 081 | Longformer: The Long-Document Transformer | 2020 | 长上下文 |
+| 082 | Big Bird: Transformers for Longer Sequences | 2020 | 长上下文 |
+| 083 | Reformer: The Efficient Transformer | 2020 | 长上下文 |
+| 084 | Megatron-LM: Training Multi-Billion Parameter Language Models | 2019 | 大模型系统 |
+| 085 | PaLM: Scaling Language Modeling with Pathways | 2022 | 大模型 |
+| 086 | Prefix-Tuning: Optimizing Continuous Prompts for Generation | 2021 | 高效微调 |
+| 087 | The Power of Scale for Parameter-Efficient Prompt Tuning | 2021 | 高效微调 |
+| 088 | Parameter-Efficient Transfer Learning for NLP (Adapter) | 2019 | 高效微调 |
+| 089 | LLM.int8(): 8-bit Matrix Multiplication for Transformers | 2022 | 量化 |
+| 090 | GPTQ: Accurate Post-Training Quantization | 2022 | 量化 |
+| 091 | Self-Instruct: Aligning Language Models with Self-Generated Instructions | 2022 | 对齐 / 数据 |
+| 092 | Toolformer: Language Models Can Teach Themselves to Use Tools | 2023 | 工具调用 |
 | 093 | Reflexion: Language Agents with Verbal Reinforcement Learning | 2023 | Agent |
 | 094 | Training Verifiers to Solve Math Word Problems | 2021 | 推理 |
 | 095 | Let's Verify Step by Step | 2023 | 推理 |
@@ -193,4 +193,4 @@
 
 ---
 
-<p align="center">持续更新中 · 33 / 100</p>
+<p align="center">持续更新中 · 50 / 100</p>
