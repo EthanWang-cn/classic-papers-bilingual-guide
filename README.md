@@ -32,7 +32,7 @@
 
 状态：✅ 已推送 ｜ 🚧 撰写中 ｜ ⏳ 计划中
 
-### 已完成（001–050）
+### 已完成（001–080）
 
 | # | 论文 | 年份 | 领域 | 为什么必读 | 状态 |
 |---:|---|---:|---|---|---|
@@ -86,46 +86,46 @@
 | 048 | [Mixtral of Experts：稀疏专家混合大模型](Mixtral%20of%20Experts%EF%BC%9A%E7%A8%80%E7%96%8F%E4%B8%93%E5%AE%B6%E6%B7%B7%E5%90%88%E5%A4%A7%E6%A8%A1%E5%9E%8B.pdf) | 2024 | 架构 | 每层 8 个专家只激活 2 个：参数量很大、每次计算很小，开源 MoE 代表 | ✅ |
 | 049 | [Direct Preference Optimization：你的语言模型其实就是一个奖励模型](Direct%20Preference%20Optimization%EF%BC%9A%E4%BD%A0%E7%9A%84%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%85%B6%E5%AE%9E%E5%B0%B1%E6%98%AF%E4%B8%80%E4%B8%AA%E5%A5%96%E5%8A%B1%E6%A8%A1%E5%9E%8B.pdf) | 2023 | 对齐 | 把 RLHF 的奖励与策略合并，用分类损失直接做偏好优化 | ✅ |
 | 050 | [InstructGPT：用人类反馈训练语言模型遵循指令](InstructGPT%EF%BC%9A%E7%94%A8%E4%BA%BA%E7%B1%BB%E5%8F%8D%E9%A6%88%E8%AE%AD%E7%BB%83%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E9%81%B5%E5%BE%AA%E6%8C%87%E4%BB%A4.pdf) | 2022 | 对齐 | SFT + 奖励模型 + PPO 三阶段，ChatGPT 之前最重要的对齐 blueprint | ✅ |
+| 051 | [Scaling Laws for Neural Language Models：神经语言模型的缩放定律](Scaling%20Laws%20for%20Neural%20Language%20Models%EF%BC%9A%E7%A5%9E%E7%BB%8F%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E7%BC%A9%E6%94%BE%E5%AE%9A%E5%BE%8B.pdf) | 2020 | 规模律 | 模型越大损失越低且服从幂律，把「堆规模」变成可预测的工程 | ✅ |
+| 052 | [Chinchilla：训练算力最优的大语言模型](Chinchilla%EF%BC%9A%E8%AE%AD%E7%BB%83%E7%AE%97%E5%8A%9B%E6%9C%80%E4%BC%98%E7%9A%84%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B.pdf) | 2022 | 规模律 | 参数与 token 应同比例增长，纠正「只堆参数」的训练配方 | ✅ |
+| 053 | [Outrageously Large Neural Networks：稀疏门控混合专家层 MoE](Outrageously%20Large%20Neural%20Networks%EF%BC%9A%E7%A8%80%E7%96%8F%E9%97%A8%E6%8E%A7%E6%B7%B7%E5%90%88%E4%B8%93%E5%AE%B6%E5%B1%82%20MoE.pdf) | 2017 | 架构 | 稀疏门控专家层：参数量极大、单次计算很小，MoE 的开山 | ✅ |
+| 054 | [Switch Transformer：用简单高效的稀疏性扩展到万亿参数模型](Switch%20Transformer%EF%BC%9A%E7%94%A8%E7%AE%80%E5%8D%95%E9%AB%98%E6%95%88%E7%9A%84%E7%A8%80%E7%96%8F%E6%80%A7%E6%89%A9%E5%B1%95%E5%88%B0%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0%E6%A8%A1%E5%9E%8B.pdf) | 2021 | 架构 | 每个 token 只路由到一个专家，把 MoE 简化到可大规模训练 | ✅ |
+| 055 | [RAG：为知识密集型任务给语言模型接上外部记忆](RAG%EF%BC%9A%E4%B8%BA%E7%9F%A5%E8%AF%86%E5%AF%86%E9%9B%86%E5%9E%8B%E4%BB%BB%E5%8A%A1%E7%BB%99%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E6%8E%A5%E4%B8%8A%E5%A4%96%E9%83%A8%E8%AE%B0%E5%BF%86.pdf) | 2020 | 检索增强 | 参数化记忆 + 非参数化检索，知识可更新、可溯源 | ✅ |
+| 056 | [DPR：用稠密向量检索替代 BM25 做开放域问答](DPR%EF%BC%9A%E7%94%A8%E7%A8%A0%E5%AF%86%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E6%9B%BF%E4%BB%A3%20BM25%20%E5%81%9A%E5%BC%80%E6%94%BE%E5%9F%9F%E9%97%AE%E7%AD%94.pdf) | 2020 | 检索增强 | 用双编码器稠密检索取代关键词匹配，RAG 的检索支柱 | ✅ |
+| 057 | [Deep RL from Human Preferences：从人类偏好中做深度强化学习](Deep%20RL%20from%20Human%20Preferences%EF%BC%9A%E4%BB%8E%E4%BA%BA%E7%B1%BB%E5%81%8F%E5%A5%BD%E4%B8%AD%E5%81%9A%E6%B7%B1%E5%BA%A6%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.pdf) | 2017 | 对齐 / RL | 让人类比较轨迹而非写奖励函数，RLHF 的思想源头 | ✅ |
+| 058 | [MAE：遮住 75% 图片让模型自己补全](MAE%EF%BC%9A%E9%81%AE%E4%BD%8F%2075%25%20%E5%9B%BE%E7%89%87%E8%AE%A9%E6%A8%A1%E5%9E%8B%E8%87%AA%E5%B7%B1%E8%A1%A5%E5%85%A8.pdf) | 2021 | 视觉自监督 | 高掩码率 + 非对称编解码，视觉自监督的简洁高效范式 | ✅ |
+| 059 | [Swin Transformer：把窗口挪一挪Transformer成了通用视觉骨干](Swin%20Transformer%EF%BC%9A%E6%8A%8A%E7%AA%97%E5%8F%A3%E6%8C%AA%E4%B8%80%E6%8C%AATransformer%E6%88%90%E4%BA%86%E9%80%9A%E7%94%A8%E8%A7%86%E8%A7%89%E9%AA%A8%E5%B9%B2.pdf) | 2021 | 视觉 | 移动窗口 + 层级结构，让 Transformer 成为通用视觉骨干 | ✅ |
+| 060 | [DETR：把目标检测变成集合预测扔掉锚框和NMS](DETR%EF%BC%9A%E6%8A%8A%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B%E5%8F%98%E6%88%90%E9%9B%86%E5%90%88%E9%A2%84%E6%B5%8B%E6%89%94%E6%8E%89%E9%94%9A%E6%A1%86%E5%92%8CNMS.pdf) | 2020 | 检测 | 二分图匹配 + Transformer，端到端检测无需锚框与 NMS | ✅ |
+| 061 | [Mask R-CNN：给Faster R-CNN加一根mask分支](Mask%20R-CNN%EF%BC%9A%E7%BB%99Faster%20R-CNN%E5%8A%A0%E4%B8%80%E6%A0%B9mask%E5%88%86%E6%94%AF.pdf) | 2017 | 检测 / 分割 | RoIAlign + 并行 mask 分支，实例分割的标准框架 | ✅ |
+| 062 | [FPN：花一份计算的钱拿到多尺度特征金字塔](FPN%EF%BC%9A%E8%8A%B1%E4%B8%80%E4%BB%BD%E8%AE%A1%E7%AE%97%E7%9A%84%E9%92%B1%E6%8B%BF%E5%88%B0%E5%A4%9A%E5%B0%BA%E5%BA%A6%E7%89%B9%E5%BE%81%E9%87%91%E5%AD%97%E5%A1%94.pdf) | 2017 | 检测 | 自顶向下 + 横向连接，一份计算换来多尺度特征 | ✅ |
+| 063 | [Focal Loss：一个损失函数让单阶段追平两阶段](Focal%20Loss%EF%BC%9A%E4%B8%80%E4%B8%AA%E6%8D%9F%E5%A4%B1%E5%87%BD%E6%95%B0%E8%AE%A9%E5%8D%95%E9%98%B6%E6%AE%B5%E8%BF%BD%E5%B9%B3%E4%B8%A4%E9%98%B6%E6%AE%B5.pdf) | 2017 | 检测 | 下调易分样本权重，解决正负样本极度不平衡 | ✅ |
+| 064 | [MoCo：把对比学习看成查字典](MoCo%EF%BC%9A%E6%8A%8A%E5%AF%B9%E6%AF%94%E5%AD%A6%E4%B9%A0%E7%9C%8B%E6%88%90%E6%9F%A5%E5%AD%97%E5%85%B8.pdf) | 2020 | 视觉自监督 | 队列 + 动量编码器维护大负样本字典，无监督视觉预训练起飞 | ✅ |
+| 065 | [SimCLR：极简对比学习框架](SimCLR%EF%BC%9A%E6%9E%81%E7%AE%80%E5%AF%B9%E6%AF%94%E5%AD%A6%E4%B9%A0%E6%A1%86%E6%9E%B6.pdf) | 2020 | 视觉自监督 | 数据增强 + 大 batch + 投影头，证明「简单」也能很强 | ✅ |
+| 066 | [BYOL：不要负样本的两个网络互预测](BYOL%EF%BC%9A%E4%B8%8D%E8%A6%81%E8%B4%9F%E6%A0%B7%E6%9C%AC%E7%9A%84%E4%B8%A4%E4%B8%AA%E7%BD%91%E7%BB%9C%E4%BA%92%E9%A2%84%E6%B5%8B.pdf) | 2020 | 视觉自监督 | 无负样本也能学到表示，打破对比学习的必需假设 | ✅ |
+| 067 | [DINO：无标签自蒸馏让ViT自己学会分割](DINO%EF%BC%9A%E6%97%A0%E6%A0%87%E7%AD%BE%E8%87%AA%E8%92%B8%E9%A6%8F%E8%AE%A9ViT%E8%87%AA%E5%B7%B1%E5%AD%A6%E4%BC%9A%E5%88%86%E5%89%B2.pdf) | 2021 | 视觉自监督 | 自蒸馏产生涌现的语义分割与注意力图，无监督 ViT 的里程碑 | ✅ |
+| 068 | [DALL·E：把文本和图像当一条数据流自回归建模](DALL%C2%B7E%EF%BC%9A%E6%8A%8A%E6%96%87%E6%9C%AC%E5%92%8C%E5%9B%BE%E5%83%8F%E5%BD%93%E4%B8%80%E6%9D%A1%E6%95%B0%E6%8D%AE%E6%B5%81%E8%87%AA%E5%9B%9E%E5%BD%92%E5%BB%BA%E6%A8%A1.pdf) | 2021 | 生成 | 文本与图像 token 统一成序列，开启大规模文生图时代 | ✅ |
+| 069 | [Latent Diffusion：把扩散搬到潜空间的高效高分辨率生成](Latent%20Diffusion%EF%BC%9A%E6%8A%8A%E6%89%A9%E6%95%A3%E6%90%AC%E5%88%B0%E6%BD%9C%E7%A9%BA%E9%97%B4%E7%9A%84%E9%AB%98%E6%95%88%E9%AB%98%E5%88%86%E8%BE%A8%E7%8E%87%E7%94%9F%E6%88%90.pdf) | 2022 | 生成 | 先压缩到潜空间再扩散，高分辨率生成的算力门槛被打下来 | ✅ |
+| 070 | [StyleGAN：把风格注入每一层的可控照片级生成](StyleGAN%EF%BC%9A%E6%8A%8A%E9%A3%8E%E6%A0%BC%E6%B3%A8%E5%85%A5%E6%AF%8F%E4%B8%80%E5%B1%82%E7%9A%84%E5%8F%AF%E6%8E%A7%E7%85%A7%E7%89%87%E7%BA%A7%E7%94%9F%E6%88%90.pdf) | 2019 | 生成 | 风格分层注入 + 解耦潜空间，让 GAN 生成可精细控制 | ✅ |
+| 071 | [WGAN：换个距离度量让GAN训练稳定](WGAN%EF%BC%9A%E6%8D%A2%E4%B8%AA%E8%B7%9D%E7%A6%BB%E5%BA%A6%E9%87%8F%E8%AE%A9GAN%E8%AE%AD%E7%BB%83%E7%A8%B3%E5%AE%9A.pdf) | 2017 | 生成 | Wasserstein 距离替掉 JS 散度，GAN 训练首次有了稳定理论 | ✅ |
+| 072 | [pix2pix：一个条件GAN通吃图到图转换](pix2pix%EF%BC%9A%E4%B8%80%E4%B8%AA%E6%9D%A1%E4%BB%B6GAN%E9%80%9A%E5%90%83%E5%9B%BE%E5%88%B0%E5%9B%BE%E8%BD%AC%E6%8D%A2.pdf) | 2017 | 生成 | 条件 GAN + L1 重建，图像转换任务的统一框架 | ✅ |
+| 073 | [CycleGAN：没有配对数据也能转换图像](CycleGAN%EF%BC%9A%E6%B2%A1%E6%9C%89%E9%85%8D%E5%AF%B9%E6%95%B0%E6%8D%AE%E4%B9%9F%E8%83%BD%E8%BD%AC%E6%8D%A2%E5%9B%BE%E5%83%8F.pdf) | 2017 | 生成 | 循环一致性损失实现无配对域转换，极大放宽数据要求 | ✅ |
+| 074 | [AlphaZero：同一套算法从零自学三种棋全部超越人类](AlphaZero%EF%BC%9A%E5%90%8C%E4%B8%80%E5%A5%97%E7%AE%97%E6%B3%95%E4%BB%8E%E9%9B%B6%E8%87%AA%E5%AD%A6%E4%B8%89%E7%A7%8D%E6%A3%8B%E5%85%A8%E9%83%A8%E8%B6%85%E8%B6%8A%E4%BA%BA%E7%B1%BB.pdf) | 2017 | 强化学习 | 单一算法从零自博弈征服国际象棋/将棋/围棋，搜索与学习融合的巅峰 | ✅ |
+| 075 | [MuZero：不告诉规则自己学世界模型来规划](MuZero%EF%BC%9A%E4%B8%8D%E5%91%8A%E8%AF%89%E8%A7%84%E5%88%99%E8%87%AA%E5%B7%B1%E5%AD%A6%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E6%9D%A5%E8%A7%84%E5%88%92.pdf) | 2019 | 强化学习 | 不预测观测只预测奖励/价值/策略，学到的隐模型足以规划 | ✅ |
+| 076 | [PPO：靠裁剪把策略更新关进笼子的默认强化学习算法](PPO%EF%BC%9A%E9%9D%A0%E8%A3%81%E5%89%AA%E6%8A%8A%E7%AD%96%E7%95%A5%E6%9B%B4%E6%96%B0%E5%85%B3%E8%BF%9B%E7%AC%BC%E5%AD%90%E7%9A%84%E9%BB%98%E8%AE%A4%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E7%AE%97%E6%B3%95.pdf) | 2017 | 强化学习 | 裁剪概率比实现稳定小步更新，on-policy 的默认基线 | ✅ |
+| 077 | [SAC：熵也要最大化的稳定高效强化学习](SAC%EF%BC%9A%E7%86%B5%E4%B9%9F%E8%A6%81%E6%9C%80%E5%A4%A7%E5%8C%96%E7%9A%84%E7%A8%B3%E5%AE%9A%E9%AB%98%E6%95%88%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0.pdf) | 2018 | 强化学习 | off-policy + 最大熵 + 双 Q，样本效率与稳定性兼得 | ✅ |
+| 078 | [Decision Transformer：把强化学习变成序列生成问题](Decision%20Transformer%EF%BC%9A%E6%8A%8A%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E5%8F%98%E6%88%90%E5%BA%8F%E5%88%97%E7%94%9F%E6%88%90%E9%97%AE%E9%A2%98.pdf) | 2021 | 强化学习 | 把回报当 prompt、动作当 token，决策变成条件序列生成 | ✅ |
+| 079 | [S4：用结构化状态空间高效建模长序列](S4%EF%BC%9A%E7%94%A8%E7%BB%93%E6%9E%84%E5%8C%96%E7%8A%B6%E6%80%81%E7%A9%BA%E9%97%B4%E9%AB%98%E6%95%88%E5%BB%BA%E6%A8%A1%E9%95%BF%E5%BA%8F%E5%88%97.pdf) | 2021 | 架构 | HiPPO + NPLR + Cauchy 核，长卷积训练/推理两全，Mamba 的地基 | ✅ |
+| 080 | [Hyena：用长卷积与门控替代注意力](Hyena%EF%BC%9A%E7%94%A8%E9%95%BF%E5%8D%B7%E7%A7%AF%E4%B8%8E%E9%97%A8%E6%8E%A7%E6%9B%BF%E4%BB%A3%E6%B3%A8%E6%84%8F%E5%8A%9B.pdf) | 2023 | 架构 | 隐式长卷积 + 门控递推复现注意力的关键能力，无注意力也能上下文学习 | ✅ |
 
-### 规划中（051–100）
+### 规划中（081–100）
 
 > 按里程碑价值编排，后续可能微调顺序。已完成的论文会从规划清单移入上方已完成清单。
 
 <details>
-<summary>点击展开后 50 篇规划</summary>
+<summary>点击展开后 20 篇规划</summary>
 
 | # | 论文 | 年份 | 方向 |
 |---:|---|---:|---|
-| 051 | Scaling Laws for Neural Language Models | 2020 | 规模律 |
-| 052 | Training Compute-Optimal Large Language Models (Chinchilla) | 2022 | 规模律 |
-| 053 | Outrageously Large Neural Networks (MoE) | 2017 | 架构 |
-| 054 | Switch Transformers | 2021 | 架构 |
-| 055 | Retrieval-Augmented Generation for Knowledge-Intensive NLP | 2020 | 检索增强 |
-| 056 | Dense Passage Retrieval for Open-Domain Question Answering | 2020 | 检索增强 |
-| 057 | Deep Reinforcement Learning from Human Preferences | 2017 | 对齐 / RL |
-| 058 | Masked Autoencoders Are Scalable Vision Learners (MAE) | 2021 | 视觉自监督 |
-| 059 | Swin Transformer: Hierarchical Vision Transformer | 2021 | 视觉 |
-| 060 | End-to-End Object Detection with Transformers (DETR) | 2020 | 检测 |
-| 061 | Mask R-CNN | 2017 | 检测 / 分割 |
-| 062 | Feature Pyramid Networks for Object Detection | 2017 | 检测 |
-| 063 | Focal Loss for Dense Object Detection | 2017 | 检测 |
-| 064 | Momentum Contrast for Unsupervised Visual Representation Learning | 2020 | 视觉自监督 |
-| 065 | A Simple Framework for Contrastive Learning (SimCLR) | 2020 | 视觉自监督 |
-| 066 | Bootstrap Your Own Latent (BYOL) | 2020 | 视觉自监督 |
-| 067 | Emerging Properties in Self-Supervised Vision Transformers (DINO) | 2021 | 视觉自监督 |
-| 068 | Zero-Shot Text-to-Image Generation (DALL·E) | 2021 | 生成 |
-| 069 | High-Resolution Image Synthesis with Latent Diffusion Models | 2022 | 生成 |
-| 070 | A Style-Based Generator Architecture for GANs (StyleGAN) | 2019 | 生成 |
-| 071 | Wasserstein GAN | 2017 | 生成 |
-| 072 | Image-to-Image Translation with Conditional Adversarial Nets | 2017 | 生成 |
-| 073 | Unpaired Image-to-Image Translation (CycleGAN) | 2017 | 生成 |
-| 074 | Mastering Chess and Shogi by Self-Play (AlphaZero) | 2017 | 强化学习 |
-| 075 | Mastering Atari, Go, Chess and Shogi (MuZero) | 2019 | 强化学习 |
-| 076 | Proximal Policy Optimization Algorithms | 2017 | 强化学习 |
-| 077 | Soft Actor-Critic | 2018 | 强化学习 |
-| 078 | Decision Transformer | 2021 | 强化学习 |
-| 079 | Efficiently Modeling Long Sequences with Structured State Spaces | 2022 | 架构 |
-| 080 | Hyena Hierarchy: Towards Larger Convolutional Language Models | 2023 | 架构 |
 | 081 | Longformer: The Long-Document Transformer | 2020 | 长上下文 |
 | 082 | Big Bird: Transformers for Longer Sequences | 2020 | 长上下文 |
 | 083 | Reformer: The Efficient Transformer | 2020 | 长上下文 |
@@ -162,4 +162,4 @@
 
 ---
 
-<p align="center">持续更新中 · 50 / 100</p>
+<p align="center">持续更新中 · 80 / 100</p>
